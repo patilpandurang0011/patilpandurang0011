@@ -1,97 +1,104 @@
 # ☁️ PANDURANG PATIL
-### CLOUD INFRASTRUCTURE | DEVOPS | DISTRIBUTED SYSTEMS
+
+### CLOUD INFRASTRUCTURE • DEVOPS • SYSTEM ENGINEERING
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,45:0C4A6E,100:312E81&text=PANDURANG%20PATIL&fontColor=67E8F9&fontSize=48&fontAlignY=38&desc=CLOUD%20SYSTEMS%20%7C%20AUTOMATION%20%7C%20INFRASTRUCTURE&descAlignY=58&descSize=14&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,35:0C4A6E,70:312E81,100:581C87&text=PANDURANG%20PATIL&fontColor=67E8F9&fontSize=50&fontAlignY=38&desc=CLOUD%20ENGINEERING%20%7C%20AUTOMATION%20%7C%20DISTRIBUTED%20SYSTEMS&descAlignY=58&descSize=13&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=67E8F9&center=true&vCenter=true&width=750&lines=Cloud+Infrastructure+%26+Architecture;Linux+Systems+%26+Networking;DevOps+%26+CI%2FCD+Automation;Containers+%26+Distributed+Systems;Infrastructure+As+Code" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=17&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=800&lines=CLOUD+INFRASTRUCTURE;LINUX+%26+NETWORK+ENGINEERING;DEVOPS+%26+CI%2FCD+AUTOMATION;CONTAINERIZATION+%26+ORCHESTRATION;INFRASTRUCTURE+AS+CODE" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/CLOUD-INFRASTRUCTURE-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ENGINEERING-DEVOPS-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CLOUD-ENGINEERING-0891B2?style=for-the-badge&logo=icloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/DEVOPS-AUTOMATION-7C3AED?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/SYSTEMS-DISTRIBUTED-0F766E?style=for-the-badge&logo=linux&logoColor=white"/>
 
 </div>
 
 ---
 
-## ◈ 01 — ENGINEERING PROFILE
+## ◈ 01 / ENGINEERING PROFILE
 
 Cloud infrastructure and software engineering focused on building, deploying, automating, and managing reliable technology systems.
 
-Focused domains:
+**CORE DOMAINS**
 
-- Cloud infrastructure and architecture
-- Linux system administration
-- Computer networking and security
-- DevOps and CI/CD automation
-- Containerization and orchestration
-- Infrastructure as Code
-- Distributed systems and storage
-- Monitoring and observability
+- ☁️ Cloud Infrastructure & Architecture
+- 🖥️ Linux System Administration
+- 🌐 Computer Networking & Security
+- ⚙️ DevOps & CI/CD Automation
+- 🐳 Containerization & Orchestration
+- 🔧 Infrastructure as Code
+- 🛰️ Distributed Systems
+- 📊 Monitoring & Observability
 
-## ◈ 02 — TECHNOLOGY ECOSYSTEM
+---
+
+## ◈ 02 / TECHNOLOGY ECOSYSTEM
 
 <div align="center">
 
-### CLOUD PLATFORMS
+### ☁️ CLOUD PLATFORMS
 
 <img src="https://skillicons.dev/icons?i=aws,gcp,azure&theme=dark"/>
 
-### SYSTEMS & NETWORKING
+### 🖥️ SYSTEMS & NETWORKING
 
 <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash&theme=dark"/>
 
-### DEVOPS & AUTOMATION
+### ⚙️ DEVOPS & INFRASTRUCTURE
 
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible,jenkins&theme=dark"/>
 
-### PROGRAMMING & SCRIPTING
+### 💻 PROGRAMMING & AUTOMATION
 
 <img src="https://skillicons.dev/icons?i=python,cpp,c&theme=dark"/>
 
-### DATABASE & OBSERVABILITY
+### 📊 DATABASE & MONITORING
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,prometheus,grafana&theme=dark"/>
 
-### DEVELOPMENT TOOLS
+### 🔗 DEVELOPMENT TOOLS
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
 
 </div>
 
-## ◈ 03 — INFRASTRUCTURE ENGINEERING
+---
 
-| Domain | Technologies |
-|---|---|
-| Cloud Computing | AWS, GCP, Azure |
-| Operating Systems | Linux, Ubuntu |
-| Networking | TCP/IP, DNS, SSH, HTTP |
-| Containers | Docker, Kubernetes |
-| Infrastructure as Code | Terraform, Ansible |
-| CI/CD | GitHub Actions, Jenkins |
-| Automation | Python, Bash |
-| Monitoring | Prometheus, Grafana |
-| Databases | PostgreSQL, MySQL, Redis |
+## ◈ 03 / INFRASTRUCTURE ENGINEERING
 
-## ◈ 04 — ENGINEERING PROJECTS
+<div align="center">
 
-**Infrastructure. Automation. Distributed Computing.**
+| ENGINEERING DOMAIN | TECHNOLOGY STACK |
+|:---|:---|
+| Cloud Computing | AWS • GCP • Azure |
+| Operating Systems | Linux • Ubuntu |
+| Networking | TCP/IP • DNS • SSH • HTTP |
+| Containers | Docker • Kubernetes |
+| Infrastructure as Code | Terraform • Ansible |
+| CI/CD | GitHub Actions • Jenkins |
+| Automation | Python • Bash |
+| Observability | Prometheus • Grafana |
+| Databases | PostgreSQL • MySQL • Redis |
 
-| Project | Technical Focus |
-|---|---|
-| NexFS | Network File System and distributed storage |
-| EpiCho | Full-stack application architecture |
-| CodeMentor AI | Automated code analysis platform |
-| Cloud Infrastructure Lab | Deployment, networking and automation |
+</div>
 
-## ◈ 05 — SYSTEM OPERATIONS
+---
+
+## ◈ 04 / SYSTEM OPERATIONS
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:020617,50:164E63,100:312E81&text=INFRASTRUCTURE%20OPERATIONS&fontColor=67E8F9&fontSize=23&fontAlignY=50" width="100%"/>
+
+</div>
 
 ```bash
 #!/bin/bash
 
-# Infrastructure Engineering Workflow
+# CLOUD INFRASTRUCTURE OPERATIONS
 
 configure_infrastructure
 manage_linux_systems
@@ -101,10 +108,12 @@ orchestrate_containers
 monitor_system_health
 optimize_performance
 
-echo "Infrastructure operations complete."
+echo "SYSTEM OPERATIONS COMPLETE"
 ```
 
-## ◈ 06 — GITHUB ANALYTICS
+---
+
+## ◈ 05 / GITHUB TELEMETRY
 
 <div align="center">
 
@@ -114,34 +123,38 @@ echo "Infrastructure operations complete."
 
 <br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=patilpandurang0011&theme=tokyonight&hide_border=true"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=patilpandurang0011&theme=tokyonight&hide_border=true"/>
 
 </div>
 
-## ◈ 07 — CONTRIBUTION ACTIVITY
+---
+
+## ◈ 06 / CONTRIBUTION NETWORK
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=patilpandurang0011&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=patilpandurang0011&bg_color=020617&color=67E8F9&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
 </div>
 
-## ◈ 08 — CONNECT
+---
+
+## ◈ 07 / ESTABLISH CONNECTION
 
 <div align="center">
 
 <a href="https://github.com/patilpandurang0011">
-<img src="https://img.shields.io/badge/GitHub-Explore%20Repositories-111827?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-EXPLORE%20REPOSITORIES-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/pandurang-patil-09a4b425b/">
-<img src="https://img.shields.io/badge/LinkedIn-Professional%20Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### ENGINEER. AUTOMATE. DEPLOY. SCALE.
+### ◈ ENGINEER • AUTOMATE • DEPLOY • SCALE ◈
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:312E81,50:0C4A6E,100:020617&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:581C87,40:312E81,75:0C4A6E,100:020617&section=footer" width="100%"/>
 
 </div>
